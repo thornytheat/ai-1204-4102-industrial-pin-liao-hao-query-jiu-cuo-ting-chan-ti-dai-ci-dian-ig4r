@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    ports:
+      - "${PORT:-18202}:8000"
+    environment:
+      MRO_DB_PATH: "${MRO_DB_PATH:-/tmp/b2b_part_normalizer.db}"
+      MRO_SNAPSHOT_DIR: "${MRO_SNAPSHOT_DIR:-/tmp/b2b_part_snapshots}"
+      MRO_RULES_PATH: "/app/configs/mro_rules.json"
+      MRO_SAMPLE_DIR: "/app/sample_data"
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3

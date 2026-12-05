@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+.git/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/

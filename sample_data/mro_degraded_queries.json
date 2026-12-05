@@ -1,0 +1,32 @@
+[
+  {
+    "query_id": "Q-DEG-001",
+    "raw_query": "PARKER OR214-V75 OD30mm",
+    "buyer_org": "plant-degraded-qa",
+    "expected_behavior": "Cyclic EOL chain detected cleanly without infinite loop"
+  },
+  {
+    "query_id": "Q-DEG-002",
+    "raw_query": "ZZZ-UNKNOWN-998877-QX",
+    "buyer_org": "plant-degraded-qa",
+    "expected_behavior": "Zero-hit unmatched part handled safely without crash"
+  },
+  {
+    "query_id": "Q-DEG-003",
+    "raw_query": "LC1D25M7C 电压:DC24V AC220V 25A",
+    "buyer_org": "plant-degraded-qa",
+    "expected_behavior": "Conflicting voltage dimensions arbitrated and logged"
+  },
+  {
+    "query_id": "Q-DEG-004",
+    "raw_query": "Ｐ／Ｎ：　Ｍ８×１．２５　１／２＂　Φ２５ｍｍ　±０．０２ｍｍ",
+    "buyer_org": "plant-degraded-qa",
+    "expected_behavior": "Full-width mixed metric/imperial units normalized with exact offset spans"
+  },
+  {
+    "query_id": "Q-DEG-005",
+    "raw_query": "   ---///   ",
+    "buyer_org": "plant-degraded-qa",
+    "expected_behavior": "Empty separator-only query returns structured zero-hit outcome"
+  }
+]

@@ -1,0 +1,13 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "b2b-part-normalizer"
+version = "1.0.0"
+description = "Industrial MRO part-number normalization, alias snapshot registry, and EOL substitution service"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+b2b-part-normalizer = "b2b_part_normalizer.cli:main"

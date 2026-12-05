@@ -1,0 +1,37 @@
+[
+  {
+    "query_id": "Q-NORM-001",
+    "raw_query": "料号: ＳＫＦ－６２０５／２Ｚ 轴承 OD52mm",
+    "buyer_org": "plant-shanghai-01"
+  },
+  {
+    "query_id": "Q-NORM-002",
+    "raw_query": "P/N: 6205-2RS1 SKF",
+    "buyer_org": "plant-suzhou-02"
+  },
+  {
+    "query_id": "Q-NORM-003",
+    "raw_query": "LC1D2510M5C AC220V 25A",
+    "buyer_org": "plant-ningbo-03"
+  },
+  {
+    "query_id": "Q-NORM-004",
+    "raw_query": "LC1D25BDC DC24V 25A",
+    "buyer_org": "plant-ningbo-03"
+  },
+  {
+    "query_id": "Q-NORM-005",
+    "raw_query": "SMC KQ2HO8-O2S 1/4\" OD8mm 1.0MPa",
+    "buyer_org": "plant-wuxi-04"
+  },
+  {
+    "query_id": "Q-NORM-006",
+    "raw_query": "MODEL# E2E-X5MEI-2M M18 DC24V IP67",
+    "buyer_org": "plant-hefei-05"
+  },
+  {
+    "query_id": "Q-NORM-007",
+    "raw_query": "MISUMI CBE8-25 M8x1.25 L25mm SUS304",
+    "buyer_org": "plant-shanghai-01"
+  }
+]
